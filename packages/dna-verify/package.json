@@ -1,0 +1,76 @@
+{
+  "name": "@bravoh/dna-verify",
+  "version": "0.1.0",
+  "description": "Offline verifier for BRAVOH Style DNA files: signature, version, the artist's consent, and how close a song sits to their sound.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.mjs"
+    },
+    "./context": {
+      "types": "./context.d.ts",
+      "default": "./context.mjs"
+    },
+    "./c2pa": {
+      "types": "./c2pa.d.ts",
+      "default": "./c2pa.mjs"
+    },
+    "./sound": {
+      "types": "./sound.d.ts",
+      "default": "./sound.mjs"
+    },
+    "./track": {
+      "types": "./track.d.ts",
+      "default": "./track.mjs"
+    }
+  },
+  "bin": {
+    "bravoh-dna-verify": "./cli.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "index.d.ts",
+    "cli.mjs",
+    "context.mjs",
+    "context.d.ts",
+    "c2pa.mjs",
+    "c2pa.d.ts",
+    "track.mjs",
+    "track.d.ts",
+    "sound.mjs",
+    "sound.d.ts",
+    "sound-model.json",
+    "embed.py",
+    "README.md",
+    "SPEC.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "bravoh",
+    "style-dna",
+    "artist-identity",
+    "consent",
+    "jws",
+    "verifier",
+    "agent-context",
+    "brand-dna",
+    "c2pa",
+    "content-credentials",
+    "audio-identity",
+    "clap"
+  ],
+  "scripts": {
+    "test": "sh ../../scripts/vitest.sh",
+    "clean": "rm -rf .turbo",
+    "prepack": "cp ../../docs/dna-spec.md SPEC.md"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "vitest": "^5.0.5"
+  }
+}
